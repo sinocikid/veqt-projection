@@ -1,11 +1,11 @@
 {
   "ticker": "VEQT.TO",
-  "currentPrice": null,
+  "currentPrice": 60.69,
   "currency": "CAD",
-  "return1yr": null,
-  "return3yr": null,
-  "return5yr": null,
+  "return1yr": 13,
+  "return3yr": 19.3,
+  "return5yr": 12.1,
   "returnInception": null,
   "inceptionDate": "2019-01-29",
-  "updatedAt": null
+  "updatedAt": "2026-12-02"
 }
