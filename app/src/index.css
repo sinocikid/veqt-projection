@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: #0a0d14;
+}
+
+body {
+  font-family: Archivo, "Noto Sans SC", system-ui, sans-serif;
+  color-scheme: dark;
+}
