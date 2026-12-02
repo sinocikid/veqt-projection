@@ -24,7 +24,7 @@ const MONO = '"JetBrains Mono", ui-monospace, SFMono-Regular, monospace';
 // ── Model inputs ─────────────────────────────────────────────────────────────
 const ANNUAL = 7800, N = 27, START = 2026;
 const INFL = 0.021;
-const SCN = [
+let SCN = [
   { key:'pess', cn:'保守',  en:'Conservative', rate:0.04,  color:COL.pess },
   { key:'base', cn:'中性',  en:'Base case',    rate:0.07,  color:COL.base },
   { key:'opt',  cn:'乐观',  en:'Optimistic',   rate:0.095, color:COL.opt  },
@@ -385,4 +385,18 @@ export function VeqtVideo(props) {
       <Sprite start={53.5} end={58}>  <SceneClose /></Sprite>
     </Stage>
   );
+}
+
+// (appended) allow App.jsx to update rates from live data
+export function setLiveRates(return5yr, returnInception) {
+  const ref = Math.min(
+    return5yr       != null ? return5yr / 100       : 0.07,
+    returnInception != null ? returnInception / 100 : 0.07,
+  );
+  if (ref <= 0) return;
+  SCN = [
+    { key:'pess', cn:'保守',  en:'Conservative', rate:Math.round(ref * 0.75 * 1000) / 1000, color:COL.pess },
+    { key:'base', cn:'中性',  en:'Base case',    rate:Math.round(ref       * 1000) / 1000, color:COL.base },
+    { key:'opt',  cn:'乐观',  en:'Optimistic',   rate:Math.round(ref * 1.25 * 1000) / 1000, color:COL.opt  },
+  ];
 }
