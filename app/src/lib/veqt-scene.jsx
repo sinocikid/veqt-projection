@@ -144,7 +144,7 @@ function SceneOpen() {
         </div>
       </div>
       <div style={{ position:'absolute', left:960, top:620, transform:'translateX(-50%)', display:'flex', gap:22 }}>
-        <Chip en="Weekly" value="$150" cn="每周投入" delay={1.15} />
+        <Chip en="Weekly" value={"$"+WEEKLY_AMT} cn="每周投入" delay={1.15} />
         <Chip en="Per year" value={INCREASE>0?'$7,800+':'$7,800'} cn={INCREASE>0?`首年，之后每年 +${ratePct(INCREASE)}`:'每年合计'} delay={1.32} />
         <Chip en="Holding" value="VEQT" cn="全球股票 ETF" color={COL.opt} delay={1.49} />
         <Chip en="Horizon" value="2026→52" cn="共 27 年" delay={1.66} />
@@ -358,7 +358,7 @@ function SceneClose() {
   return (
     <div style={{ position:'absolute', inset:0, opacity:f.o, transform:`translateY(${f.y}px)` }}>
       <div style={{ position:'absolute', left:960, top:360, transform:'translateX(-50%)', textAlign:'center', width:1500 }}>
-        <div style={{ fontFamily:FACE, fontSize:34, color:COL.muted, opacity:reveal(localTime,0.2,0.5) }}>每周 $150{INCREASE>0?' 起':''} · 坚持 27 年 · 投入 {money(TOTAL_CONTRIB)}</div>
+        <div style={{ fontFamily:FACE, fontSize:34, color:COL.muted, opacity:reveal(localTime,0.2,0.5) }}>每周 ${WEEKLY_AMT}{INCREASE>0?' 起':''} · 坚持 27 年 · 投入 {money(TOTAL_CONTRIB)}</div>
         <div style={{ fontFamily:FACE, fontSize:30, color:COL.muted, marginTop:24, opacity:reveal(localTime,0.5,0.5) }}>中性预测 · Base case</div>
         <Num to={FINAL.base} start={0.6} dur={1.8} style={{ display:'block', fontSize:160, fontWeight:700, color:COL.text, marginTop:4, lineHeight:1 }} />
         <div style={{ fontFamily:FACE, fontSize:24, color:COL.faint, marginTop:40, opacity:reveal(localTime,1.6,0.6) }}>
