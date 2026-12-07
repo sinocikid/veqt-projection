@@ -1,11 +1,19 @@
 {
   "ticker": "VEQT.TO",
-  "currentPrice": 60.69,
+  "currentPrice": 59.78,
   "currency": "CAD",
-  "return1yr": 13,
-  "return3yr": 19.3,
-  "return5yr": 12.1,
+  "return1yr": 11.3,
+  "return3yr": 18.7,
+  "return5yr": 11.8,
   "returnInception": null,
   "inceptionDate": "2019-01-29",
-  "updatedAt": "2026-12-02"
+  "news": [
+    {
+      "title": "Vanguard Investments Canada Announces Estimated 2026 Annual Capital Gains Distributions for the Vanguard ETFs®",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/vanguard-investments-canada-announces-estimated-185900270.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "date": "2026-11-18"
+    }
+  ],
+  "updatedAt": "2026-12-07"
 }
